@@ -115,6 +115,10 @@ function calculator() {
     for (let i = 0; i < history.length; i++) {
         console.log(`${i + 1}. ${history[i]}`);
     }
+    function clearHistory(history){
+    history.length = 0;
+    console.log("History cleared successfully.");
+}
 }
 }
 
