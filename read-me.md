@@ -19,3 +19,10 @@ node calculator.js
 
 ## Author
 Abdurrahman Sulaiman
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- History tracking
+- Clear history
