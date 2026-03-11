@@ -122,6 +122,12 @@ function calculator() {
     history.length = 0;
     console.log("History cleared successfully.");
 }
+}function divide(a, b) {
+    if (b === 0) {
+        console.log("Error: Cannot divide by zero.");
+        return null;
+    }
+    return a / b;
 }
 }
 
