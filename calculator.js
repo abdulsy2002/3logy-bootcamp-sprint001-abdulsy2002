@@ -137,6 +137,6 @@ function add(a, b){
     console.log("❌ Invalid input. Please enter valid numbers only.");
     startCalculator();
     return;
-}
+}console.log(`✅ Result: ${result}`);
 // Run the calculator
 calculator();
