@@ -1,3 +1,6 @@
+console.log("\n=======================");
+console.log("     SIMPLE CALCULATOR ");
+console.log("=======================");
 // Calculator Project
 
 let history = [];
