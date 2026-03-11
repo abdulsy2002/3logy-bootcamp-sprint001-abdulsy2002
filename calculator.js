@@ -103,6 +103,19 @@ function calculator() {
 
         console.log("Result:", result);
     }
+
+    function showHistory(history) {
+    console.log("\n--- Calculation History ---");
+
+    if (history.length === 0) {
+        console.log("No calculations yet.");
+        return;
+    }
+
+    for (let i = 0; i < history.length; i++) {
+        console.log(`${i + 1}. ${history[i]}`);
+    }
+}
 }
 
 // Run the calculator
