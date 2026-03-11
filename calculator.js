@@ -130,6 +130,9 @@ function calculator() {
     return a / b;
 }console.log(`Result: ${result}`);
 }
-
+// Function to add two numbers
+function add(a, b){
+    return a + b;
+}
 // Run the calculator
 calculator();
