@@ -128,7 +128,7 @@ function calculator() {
         return null;
     }
     return a / b;
-}
+}console.log(`Result: ${result}`);
 }
 
 // Run the calculator
