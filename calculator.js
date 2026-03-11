@@ -133,6 +133,10 @@ function calculator() {
 // Function to add two numbers
 function add(a, b){
     return a + b;
+}if (!isValidNumber(n1) || !isValidNumber(n2)) {
+    console.log("❌ Invalid input. Please enter valid numbers only.");
+    startCalculator();
+    return;
 }
 // Run the calculator
 calculator();
